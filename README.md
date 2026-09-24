@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Jabar 👋
 
-<!--
-**khairatjabar64-netizen/khairatjabar64-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### WordPress Developer | Elementor Pro | WooCommerce | Website Design
 
-Here are some ideas to get you started:
+I build, redesign, and optimize **WordPress websites** that are fast, responsive, easy to manage, and built with the user in mind.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Do
+
+- WordPress Website Development
+- Elementor & Elementor Pro
+- WooCommerce Websites
+- Website Redesign & Improvements
+- Landing Pages
+- Speed Optimization & Core Web Vitals
+- Responsive & Mobile-Friendly Design
+- WordPress Bug Fixes
+- Figma to WordPress
+- SEO-Friendly Website Structure
+- Website Maintenance
+
+### Tech & Tools
+
+`WordPress` `Elementor` `WooCommerce` `PHP` `HTML` `CSS` `JavaScript` `MySQL` `Git` `GitHub`
+
+### What You'll Find Here
+
+I'm using GitHub to document projects, experiments, reusable components, WordPress solutions, and web development work.
+
+### Let's Build Something Great
+
+I'm available for WordPress development, redesigns, performance improvements, and custom website projects.
+
+**Open to freelance opportunities and collaborations.**
