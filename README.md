@@ -1,33 +1,42 @@
+
 # Hi, I'm Jabar 👋
 
-### WordPress Developer | Elementor Pro | WooCommerce | Website Design
+### WordPress Developer | PHP | Frontend Development | WooCommerce
 
-I build, redesign, and optimize **WordPress websites** that are fast, responsive, easy to manage, and built with the user in mind.
+I help businesses build, improve, and maintain professional websites that are responsive, user-friendly, and easy to manage.
 
-### What I Do
+### What I Can Help You With
 
-- WordPress Website Development
-- Elementor & Elementor Pro
-- WooCommerce Websites
-- Website Redesign & Improvements
-- Landing Pages
-- Speed Optimization & Core Web Vitals
-- Responsive & Mobile-Friendly Design
-- WordPress Bug Fixes
-- Figma to WordPress
-- SEO-Friendly Website Structure
-- Website Maintenance
+- WordPress website development and redesign
+- Elementor and Elementor Pro
+- WooCommerce store development
+- Website bug fixing and troubleshooting
+- Responsive HTML, CSS and JavaScript development
+- PHP customization
+- Website speed and performance improvements
+- Landing pages and business websites
+- Website maintenance and improvements
 
-### Tech & Tools
+### Technical Skills
 
-`WordPress` `Elementor` `WooCommerce` `PHP` `HTML` `CSS` `JavaScript` `MySQL` `Git` `GitHub`
+`WordPress` `Elementor` `WooCommerce` `PHP` `HTML5` `CSS3` `JavaScript` `MySQL` `Git` `GitHub`
 
-### What You'll Find Here
+### Open Source Contributions
 
-I'm using GitHub to document projects, experiments, reusable components, WordPress solutions, and web development work.
+I contribute to open-source projects through documentation improvements, bug fixes, and website-related development.
 
-### Let's Build Something Great
+- WordPress ecosystem contributions
+- Gutenberg and plugin documentation
+- README improvements
+- Frontend and usability improvements
 
-I'm available for WordPress development, redesigns, performance improvements, and custom website projects.
+### What I'm Looking For
 
-**Open to freelance opportunities and collaborations.**
+- Freelance development projects
+- Paid website development opportunities
+- Open-source collaborations
+- WordPress and WooCommerce projects
+
+### Contact
+
+Available for freelance projects and development collaborations.
